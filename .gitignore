@@ -1,0 +1,4 @@
+# Claude Code settings – not part of the website
+.claude/
+# macOS system file
+.DS_Store

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page fit the phone screen -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Min Wathan Zaw</title>
+  <meta name="description" content="Personal portfolio of Min Wathan Zaw, a beginner developer interested in networks, IoT and the cloud.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navigation bar ===== -->
+  <header class="navbar">
+    <nav class="container" aria-label="Main navigation">
+      <a href="index.html" class="logo">Min Wathan Zaw</a>
+
+      <!-- Hamburger button (only shows on phone) -->
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+
+      <ul class="nav-links" id="nav-links">
+        <!-- "active" class highlights the current page -->
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Main content ===== -->
+  <main>
+    <!-- Hero section: the big introduction, fills the first screen -->
+    <section class="hero">
+      <div class="container hero-content">
+
+        <!-- Text on the left -->
+        <div class="hero-text">
+          <h1>Hi, I'm <span>Min Wathan Zaw</span></h1>
+          <p>Beginner developer interested in networks, IoT and the cloud.</p>
+
+          <div class="hero-buttons">
+            <!-- "#projects" scrolls down to the section with id="projects" -->
+            <a href="#projects" class="btn btn-primary">See my projects</a>
+            <a href="#about" class="btn btn-secondary">About me</a>
+          </div>
+        </div>
+
+        <!-- Profile photo on the right -->
+        <img src="images/profile.jpg" alt="Avatar of Min Wathan Zaw: a black cat wearing sunglasses" class="profile-img hero-photo">
+      </div>
+
+      <!-- Small arrow that tells people they can scroll down -->
+      <a href="#about" class="scroll-hint" aria-label="Scroll down to About Me">↓</a>
+    </section>
+
+    <!-- All the other sections. You scroll down to see them.
+         "reveal" = the section fades in when it comes on screen (see script.js) -->
+    <div class="container">
+
+      <!-- About -->
+      <section class="section home-section reveal" id="about">
+        <h2>About Me</h2>
+        <p class="lead">
+          Hi! I'm a beginner developer. I like to understand how things are
+          connected – computers, networks, small devices and the cloud.
+          I learn by building small projects and sharing them on GitHub.
+        </p>
+      </section>
+
+      <!-- Education -->
+      <section class="section home-section reveal" id="education">
+        <h2>Education</h2>
+        <ul class="info-list">
+          <li>
+            <strong>GED</strong>
+            <span>General Educational Development diploma</span>
+          </li>
+          <li>
+            <strong>IELTS</strong>
+            <span>Overall band 7.5</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Skills -->
+      <section class="section home-section reveal" id="skills">
+        <h2>Skills</h2>
+        <ul class="tags">
+          <li class="tag">HTML</li>
+          <li class="tag">CSS</li>
+          <li class="tag">JavaScript</li>
+          <li class="tag">C#</li>
+          <li class="tag">Git &amp; GitHub</li>
+          <li class="tag">Basic Networking</li>
+          <li class="tag">IoT basics</li>
+        </ul>
+      </section>
+
+      <!-- What I'm learning -->
+      <section class="section home-section reveal" id="learning">
+        <h2>What I'm learning now</h2>
+        <ul class="simple-list">
+          <li>Cloud computing basics</li>
+          <li>Networking (Cisco Networking Academy)</li>
+          <li>Better C#</li>
+        </ul>
+      </section>
+
+      <!-- Projects -->
+      <section class="section home-section reveal" id="projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+
+          <article class="card">
+            <h3>My Portfolio Website</h3>
+            <p>This website! A simple, responsive site made with plain HTML, CSS and a little JavaScript.</p>
+            <ul class="tags">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+            <a href="https://github.com/ZhangFangyi-coder/ZhangFangyi-coder.github.io" class="btn btn-primary" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+
+          <article class="card">
+            <h3>C# Practice Programs</h3>
+            <p>Small console programs I wrote to practise C# basics like loops, classes and lists.</p>
+            <ul class="tags">
+              <li class="tag">C#</li>
+              <li class="tag">.NET</li>
+            </ul>
+            <a href="https://github.com/ZhangFangyi-coder/csharp-practice" class="btn btn-primary" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+
+          <article class="card">
+            <h3>IoT Smart Monitoring System</h3>
+            <p>An ESP32 board that reads sensor data and sends it over Wi-Fi so I can check it from anywhere.</p>
+            <ul class="tags">
+              <li class="tag">ESP32</li>
+              <li class="tag">Arduino C++</li>
+              <li class="tag">Sensors</li>
+            </ul>
+            <a href="https://github.com/ZhangFangyi-coder/smart-monitoring-iot" class="btn btn-primary" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Min Wathan Zaw</p>
+      <a href="https://github.com/ZhangFangyi-coder" target="_blank" rel="noopener">My GitHub</a>
+    </div>
+  </footer>
+
+  <!-- JavaScript for the phone menu and the scroll animations -->
+  <script src="js/script.js"></script>
+</body>
+</html>
